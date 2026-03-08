@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Musome - Courses</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>Musome</h1>
+    <nav>
+        <a href="profile.html">Profile</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="index.html" onclick="logout()">Logout</a>
+    </nav>
+</header>
+<main>
+    <h2>Our Courses</h2>
+    <div class="course-list">
+        <div class="course-card">
+            <h3>Programming (OOP)</h3>
+            <p>Learn the fundamentals of object‑oriented programming using examples in languages such as Java or C#; focus on classes, objects, inheritance, and polymorphism.</p>
+        </div>
+        <div class="course-card">
+            <h3>DM1</h3>
+            <p>DM1 covers database modelling and management, teaching how to design relational schemas, normalize data, and use SQL to query and manipulate databases.</p>
+        </div>
+        <div class="course-card">
+            <h3>eService</h3>
+            <p>An introduction to electronic service technologies, exploring web services, APIs, and how to build and consume RESTful endpoints for modern applications.</p>
+        </div>
+    </div>
+</main>
+<footer>&copy; 2026 Musome</footer>
+<script>
+const user = localStorage.getItem("loggedInUser");
+if(!user) window.location.href = "login.html";
+function logout(){
+    localStorage.removeItem("loggedInUser");
+}
+</script>
+</body>
+</html>
